@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11101a">
+  <meta name="description" content="A fan-made corner of the internet for K-pop conversations, fan projects, playlists, and community events.">
+  <title>Seoul Society — find your people, find your bias</title>
+  <link rel="preconnect" href="https://player.vimeo.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=redred-fade">
+</head>
+<body>
+  <div class="topline"><span class="live-dot"></span> YOUR DAILY DOSE OF K-POP, COMMUNITY-APPROVED <span class="topline-star">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Seoul Society home"><span class="brand-mark">S<span>✦</span></span><span class="brand-name">SEOUL<br><b>SOCIETY</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="#feed">The feed</a><a href="#groups">Fandoms</a><a href="#events">Fan calendar</a></nav>
+    <div class="header-actions"><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search the society" aria-label="Search posts"></label><button class="avatar" type="button" aria-label="Your profile">R</button></div>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow"></div><div class="hero-copy"><div class="eyebrow"><span class="spark">✦</span> A LITTLE LOUDER, A LOT CLOSER</div>
+        <h1 id="hero-title">Your people.<br><em>Your playlist.</em><br>Your corner of K-pop.</h1>
+        <p>Come for the comebacks. Stay for the fan projects, late-night theories, and friends who just <i>get it.</i></p>
+        <div class="hero-buttons"><a class="button button-bright" href="#feed">Explore the feed <span>✦</span></a><a class="button button-quiet" href="#groups">Find your fandom</a></div>
+        <div class="hero-foot"><span class="tiny-avatars"><i>✿</i><i>♡</i><i>★</i><i>♪</i></span><span><b>Made by fans,</b> for every kind of fan.</span></div>
+      </div>
+      <div class="hero-art mv-banner" role="img" aria-label="Music video excerpts from IVE, BABYMONSTER, BTS and CORTIS"></div>
+    </section>
+
+    <section class="ticker" aria-label="Community interests"><span>ON REPEAT</span><b>COMEBACKS</b><i>✳</i><b>FAN PROJECTS</b><i>✳</i><b>PLAYLISTS</b><i>✳</i><b>LIGHTSTICK CHECK</b><i>✳</i><b>NEW FRIENDS</b><i>✳</i><b>ON REPEAT</b></section>
+
+    <div class="content-grid">
+      <section class="feed-column" id="feed">
+        <div class="section-heading"><div><div class="eyebrow">THE COMMUNITY BOARD</div><h2>Fresh from the feed <span class="heading-star">✦</span></h2></div><button class="text-button" id="clearSearch" type="button">Reset view</button></div>
+        <div class="feed-tabs" role="tablist" aria-label="Filter feed"><button class="feed-tab selected" data-filter="all" type="button">For you</button><button class="feed-tab" data-filter="chat" type="button">Fan chat</button><button class="feed-tab" data-filter="projects" type="button">Fan projects</button><button class="feed-tab" data-filter="playlists" type="button">Playlists</button></div>
+        <form class="composer" id="postForm"><div class="composer-avatar">R</div><label class="composer-field"><span class="sr-only">Share a thought with the community</span><input id="postInput" maxlength="220" placeholder="What’s on your playlist today?" required></label><button class="post-button" type="submit">Post <span>✦</span></button></form>
+        <div class="demo-note"><span>✦</span> Community examples below are demo posts. Add your own to make this space yours.</div>
+        <div id="postList" class="post-list" aria-live="polite">
+          <article class="post-card" data-category="chat" data-search="seventeen favorite performance dance stage chat">
+            <div class="post-head"><div class="member-avatar a-lilac">m</div><div class="member-meta"><b>minji’s mixtape <span class="member-badge">✦</span></b><span>@minji.mp3 · 18 min ago <i class="tag">FAN CHAT</i></span></div><button class="more" aria-label="More post options">···</button></div>
+            <p>Which SEVENTEEN performance would you show someone who’s never seen them? I need a gateway-stage recommendation for my cousin 👀</p>
+            <div class="post-tags"><span>#SEVENTEEN</span><span>#PerformanceTalk</span></div>
+            <div class="post-actions"><button class="like" type="button"><span>♡</span><b>42</b></button><button class="comment" type="button"><span>◯</span> 18 replies</button><button class="save" type="button" aria-label="Save post">⌑</button></div>
+          </article>
+          <article class="post-card featured-post" data-category="projects" data-search="fan project birthday cup sleeve volunteer help">
+            <div class="post-head"><div class="member-avatar a-peach">j</div><div class="member-meta"><b>joyful orbit <span class="member-badge">✦</span></b><span>@joyfulorbit · 1 hr ago <i class="tag tag-pink">FAN PROJECT</i></span></div><button class="more" aria-label="More post options">···</button></div>
+            <p>Putting together a tiny birthday cup-sleeve meet-up idea for our city. Would anyone want to help with the playlist + little freebies? Everyone’s welcome 💌</p>
+            <div class="project-banner"><div><small>FAN PROJECT IDEA</small><b>Little moments,<br>big love.</b></div><span>♡</span></div>
+            <div class="post-tags"><span>#FanProject</span><span>#MakeTogether</span></div>
+            <div class="post-actions"><button class="like" type="button"><span>♡</span><b>86</b></button><button class="comment" type="button"><span>◯</span> 27 replies</button><button class="save" type="button" aria-label="Save post">⌑</button></div>
+          </article>
+          <article class="post-card" data-category="playlists" data-search="aespa playlist late night drive songs mood">
+            <div class="post-head"><div class="member-avatar a-mint">k</div><div class="member-meta"><b>kai’s little cloud <span class="member-badge">✦</span></b><span>@cloudnine · 3 hrs ago <i class="tag tag-blue">PLAYLISTS</i></span></div><button class="more" aria-label="More post options">···</button></div>
+            <p>Making a “main character on the way home” playlist. Drop one K-pop song that makes the city lights hit different ✨</p>
+            <div class="post-tags"><span>#PlaylistExchange</span><span>#AfterHours</span></div>
+            <div class="post-actions"><button class="like" type="button"><span>♡</span><b>31</b></button><button class="comment" type="button"><span>◯</span> 12 replies</button><button class="save" type="button" aria-label="Save post">⌑</button></div>
+          </article>
+        </div>
+        <div id="emptyState" class="empty-state" hidden><span>✦</span><b>No posts found in this corner.</b><p>Try another fandom, word, or feed tab.</p></div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="side-card groups-card" id="groups"><div class="side-heading"><div><span class="eyebrow">YOUR NEXT RABBIT HOLE</span><h3>Fandom rooms</h3></div><a href="#groups" class="small-link">Browse rooms</a></div>
+          <a href="#feed" class="group-row"><span class="group-icon icon-rose">♥</span><span><b>CARAT Corner</b><small>SEVENTEEN · fan chat</small></span><i></i></a>
+          <a href="#feed" class="group-row"><span class="group-icon icon-blue">✧</span><span><b>MY WORLD</b><small>aespa · theories & edits</small></span><i></i></a>
+          <a href="#feed" class="group-row"><span class="group-icon icon-yellow">✳</span><span><b>STAY Lounge</b><small>Stray Kids · all things SKZ</small></span><i></i></a>
+          <a href="#feed" class="group-row"><span class="group-icon icon-lilac">♫</span><span><b>Multi-stan HQ</b><small>For the many-playlist people</small></span><i></i></a>
+        </section>
+        <section class="side-card event-card" id="events"><div class="event-top"><span class="eyebrow">SAVE A SPOT</span><span class="calendar-icon">▦</span></div><h3>Fan calendar</h3><p>Little plans make the best memories. See what the community is dreaming up.</p>
+          <div class="event-item"><div class="event-date"><b>08</b><span>SAT</span></div><div><b>Playlist swap night</b><small>Community hangout · online</small></div><button class="rsvp" type="button" aria-label="Join Playlist swap night">＋</button></div>
+          <div class="event-item"><div class="event-date date-lilac"><b>15</b><span>SAT</span></div><div><b>Fan art & photocard chat</b><small>Show-and-tell · online</small></div><button class="rsvp" type="button" aria-label="Join Fan art and photocard chat">＋</button></div>
+          <div class="event-foot"><span class="event-demo">DEMO EVENTS</span><a href="#events">See calendar</a></div>
+        </section>
+        <section class="side-card playlist-card" id="playlist"><div class="playlist-head"><div><span class="eyebrow">SEOUL SOCIETY MIX</span><h3>On repeat <span>✦</span></h3></div><span class="playlist-count">06 TRACKS</span></div><p class="playlist-subtitle">A little bit of every mood.</p>
+          <ol class="track-list">
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=-GQg25oP0S4" target="_blank" rel="noopener noreferrer" aria-label="Play Super by SEVENTEEN on YouTube"><span class="track-cover cover-pink">S</span><span class="track-info"><b>Super</b><small>SEVENTEEN</small></span><span class="track-mood">HYPE</span><span class="track-play">PLAY</span></a></li>
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=Y8JFxS1HlDo" target="_blank" rel="noopener noreferrer" aria-label="Play LOVE DIVE by IVE on YouTube"><span class="track-cover cover-lilac">L</span><span class="track-info"><b>LOVE DIVE</b><small>IVE</small></span><span class="track-mood">GLOW</span><span class="track-play">PLAY</span></a></li>
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=pSUydWEqKwE" target="_blank" rel="noopener noreferrer" aria-label="Play Ditto by NewJeans on YouTube"><span class="track-cover cover-blue">D</span><span class="track-info"><b>Ditto</b><small>NewJeans</small></span><span class="track-mood">LATE NIGHT</span><span class="track-play">PLAY</span></a></li>
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=pyf8cbqyfPs" target="_blank" rel="noopener noreferrer" aria-label="Play ANTIFRAGILE by LE SSERAFIM on YouTube"><span class="track-cover cover-yellow">A</span><span class="track-info"><b>ANTIFRAGILE</b><small>LE SSERAFIM</small></span><span class="track-mood">BOLD</span><span class="track-play">PLAY</span></a></li>
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=gdZLi9oWNZg" target="_blank" rel="noopener noreferrer" aria-label="Play Dynamite by BTS on YouTube"><span class="track-cover cover-mint">D</span><span class="track-info"><b>Dynamite</b><small>BTS</small></span><span class="track-mood">FEEL GOOD</span><span class="track-play">PLAY</span></a></li>
+            <li><a class="track-select" href="https://www.youtube.com/watch?v=D8VEhcPeSlc" target="_blank" rel="noopener noreferrer" aria-label="Play Drama by aespa on YouTube"><span class="track-cover cover-rose">D</span><span class="track-info"><b>Drama</b><small>aespa</small></span><span class="track-mood">POWER</span><span class="track-play">PLAY</span></a></li>
+          </ol>
+          <div class="playlist-note"><span>♫</span> Tap a track to play its official YouTube video.</div>
+        </section>
+      </aside>
+    </div>
+    <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">S<span>✦</span></span><span class="brand-name">SEOUL<br><b>SOCIETY</b></span></a><span>Fan-made with a lot of love <i>♡</i></span><span>Be kind. Credit creators. Keep it cozy.</span><span class="creator-credit">Created By Rupankan Bhowmik</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=dynamite-redred-dance"></script>
+</body>
+</html>
