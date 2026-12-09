@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css?v=aesthetic-v2">
 </head>
 <body>
@@ -88,7 +89,48 @@
         </section>
       </aside>
     </div>
-    <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">S<span>✦</span></span><span class="brand-name">SEOUL<br><b>SOCIETY</b></span></a><span>Fan-made with a lot of love <i>♡</i></span><span>Be kind. Credit creators. Keep it cozy.</span><span class="creator-credit">Created By Rupankan Bhowmik</span></footer>
+    <footer class="site-footer animate-fade-in-up" style="animation-delay: 1.2s;">
+      <div class="footer-content">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#top" aria-label="Seoul Society home">
+            <span class="footer-brand-mark">S<span style="color:var(--pink);font-size:12px">✦</span></span>
+            <span class="footer-brand-name">SEOUL SOCIETY</span>
+          </a>
+          <p class="footer-tagline">A fan-made corner of the internet for K-pop conversations, fan projects, playlists, and community events.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <div class="footer-nav-group">
+            <h4>Community</h4>
+            <ul>
+              <li><a href="#feed">The Feed</a></li>
+              <li><a href="#groups">Fandom Rooms</a></li>
+              <li><a href="#events">Fan Calendar</a></li>
+              <li><a href="#playlist">Community Mix</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-group">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Community Guidelines</a></li>
+              <li><a href="#">Creator Portal</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-credit-col">
+          <p class="footer-copyright">© 2025 Seoul Society. All rights reserved.</p>
+          <p class="footer-maker">Created By Rupankan Bhowmik</p>
+        </div>
+      </div>
+    </footer>
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js?v=dynamite-redred-dance"></script>
