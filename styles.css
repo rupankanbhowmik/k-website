@@ -444,9 +444,6 @@ body {
     radial-gradient(ellipse at 45% 79%, #37214a 0, transparent 48%),
     linear-gradient(130deg, #242137, #10101a 72%);
   z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 .hero-art::before {
   content: ""; position: absolute; inset: 0;
@@ -456,28 +453,24 @@ body {
   z-index: 1;
 }
 .mv-banner {
-  position: relative;
-  aspect-ratio: 16 / 9;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  max-width: 640px;
+  height: 100%;
   background: #0a0a12;
   isolation: isolate;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.5);
+  border-radius: 0 24px 24px 0;
 }
 .mv-banner::before { display: none; }
 
-/* Injected music-video clips — contain so nothing is cropped */
+/* Injected music-video clips — fill entire box, no letterboxing */
 .native-preview {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   background: #000;
   opacity: 0;
@@ -485,24 +478,24 @@ body {
 }
 .native-preview.show { opacity: 1; }
 
-/* Iframe embed fallback */
+/* Iframe embed fallback — also fills box */
 .clip-layer {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
   opacity: 0;
   transition: opacity 750ms cubic-bezier(.22,.61,.36,1);
   pointer-events: none;
-  width: 100%;
-  height: 100%;
 }
 .clip-layer.is-active { opacity: 1; z-index: 1; }
 .clip-layer iframe {
   position: absolute;
-  top: 50%; left: 50%;
-  width: 100%; height: 100%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   border: 0;
-  transform: translate(-50%, -50%);
 }
 .clip-layer iframe { pointer-events: none; }
 
